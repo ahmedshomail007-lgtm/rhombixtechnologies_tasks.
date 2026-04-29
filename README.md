@@ -16,10 +16,14 @@ The repository is organized for clarity and performance:
 
 Plaintext
 ├── index.html          # Main structural entry point (Sequenced Layout)
+
 ├── style.css           # Custom styles, animations, and typography
+
 ├── script.js          # Dynamic project injection & scroll logic
+
 └── assets/             # Images, icons, and professional headshots
-🛠️ Technical Implementation
+
+Technical Implementation
 Sequential Content Flow: Architected to guide the user through my professional narrative: Introduction ➔ Projects ➔ Leadership ➔ Certifications ➔ Contact.
 
 Dynamic Rendering: Projects are managed via a JavaScript object array, allowing for easy updates and modular expansion.
