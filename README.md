@@ -1,4 +1,5 @@
-Professional Portfolio
+# Professional Portfolio
+
 A high-performance, responsive personal portfolio designed to showcase technical expertise in Frontend Development and UI/UX Design. This project serves as a central hub for my professional identity, university projects, and my ongoing journey as a Web Development Intern at Rhomix.
 
 Design Philosophy
